@@ -5,7 +5,7 @@
     "build": "sh ./scripts/build.sh"
   },
   "devDependencies": {
-    "rollup": "^1.29.0",
+    "rollup": "^4.59.0",
     "serve": "^11.3.0"
   }
 }
